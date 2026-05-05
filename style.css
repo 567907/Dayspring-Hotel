@@ -495,7 +495,7 @@ footer {
 
 .footer-content {
     display: grid;
-    grid-template-columns: repeat(24, 1fr);
+    grid-template-columns: repeat(4, 1fr);
     gap: 40px;
     max-width: 1100px;
     margin: 0 auto 40px;
@@ -552,10 +552,10 @@ footer {
 .footer-bottom {
     text-align: center;
     border-top: 1px solid #333;
-    padding-top: 1px;
+    padding-top: 20px;
     color: #aaa;
-    font-size: 10px;
-    max-width: 100px;
+    font-size: 14px;
+    max-width: 1100px;
     margin: 0 auto;
 }
 
